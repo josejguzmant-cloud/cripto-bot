@@ -2,46 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1795384421.3463347,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.002572,
-   "entrada_max": 0.0025935358537178175,
-   "pool": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-   "red": "solana",
-   "riesgo_pct": 3.349277405570375,
-   "simbolo": "PUMP",
-   "stop": 0.00248585658512873,
-   "t1": 0.002701215122306905,
-   "t2": 0.00283043024461381,
-   "tipo": "retroceso",
-   "token": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-   "ultimo_precio": 0.002416,
-   "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd"
-  },
-  {
-   "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1795384421.3463347,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.002572,
-   "entrada_max": 0.0025935358537178175,
-   "pool": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-   "red": "solana",
-   "riesgo_pct": 3.349277405570375,
-   "simbolo": "PUMP",
-   "stop": 0.00248585658512873,
-   "t1": 0.002701215122306905,
-   "t2": 0.00283043024461381,
-   "tipo": "retroceso",
-   "token": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-   "ultimo_precio": 0.002416,
-   "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd"
-  },
-  {
-   "abierta": false,
    "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1795472860.6747322,
@@ -116,10 +76,10 @@
    "t2": 101.5410496997325,
    "tipo": "retroceso",
    "token": "0xb20000000000000000000016e38fd364d271ba28",
-   "ultimo_precio": 92.87,
+   "ultimo_precio": 93.038,
    "url": "https://dexscreener.com/base/0x90054b8465f201fa4e1d462c5205359b2e978eb3e71fb248094fc0f812546027"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-11-29T18:10:05+00:00"
+ "ultima_vuelta": "2026-11-30T00:12:03+00:00"
 }
