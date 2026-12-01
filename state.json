@@ -2,26 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "objetivo 2",
-   "comprada": false,
-   "creada": 1795472860.6747322,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.0023484188596415586,
-   "entrada_max": 0.00242839387727003,
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "red": "solana",
-   "riesgo_pct": 13.621934145202372,
-   "simbolo": "FIONA",
-   "stop": 0.002028518789127673,
-   "t1": 0.0028282689654123873,
-   "t2": 0.0033081190711832156,
-   "tipo": "retroceso",
-   "token": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "ultimo_precio": 0.004277,
-   "url": "https://dexscreener.com/solana/djbltx1hrgzzrjgj7cwtx6sn3d7tbliytkgwombuwtvb"
-  },
-  {
-   "abierta": false,
    "cierre": "stop",
    "comprada": false,
    "creada": 1795695506.4540074,
@@ -81,7 +61,8 @@
    "url": "https://dexscreener.com/base/0x90054b8465f201fa4e1d462c5205359b2e978eb3e71fb248094fc0f812546027"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1796074913.0865004,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -96,9 +77,10 @@
    "t2": 0.87976923179746,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+   "ultimo_precio": 0.8924,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-11-30T21:42:58+00:00"
+ "ultima_vuelta": "2026-12-01T10:15:40+00:00"
 }
