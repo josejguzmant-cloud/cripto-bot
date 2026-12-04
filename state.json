@@ -2,46 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1795695506.4540074,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 27.82,
-   "entrada_max": 28.10019317267329,
-   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
-   "red": "base",
-   "riesgo_pct": 4.028658126143618,
-   "simbolo": "VVV",
-   "stop": 26.699227309306846,
-   "t1": 29.50115903603973,
-   "t2": 31.182318072079465,
-   "tipo": "retroceso",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 26.19,
-   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
-  },
-  {
-   "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1795695506.4540074,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 27.82,
-   "entrada_max": 28.10019317267329,
-   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
-   "red": "base",
-   "riesgo_pct": 4.028658126143618,
-   "simbolo": "VVV",
-   "stop": 26.699227309306846,
-   "t1": 29.50115903603973,
-   "t2": 31.182318072079465,
-   "tipo": "retroceso",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 26.19,
-   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
-  },
-  {
-   "abierta": false,
    "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1795869820.1558466,
@@ -82,5 +42,5 @@
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-03T10:10:52+00:00"
+ "ultima_vuelta": "2026-12-04T07:11:09+00:00"
 }
