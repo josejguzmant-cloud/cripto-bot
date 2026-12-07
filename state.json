@@ -1,26 +1,6 @@
 {
  "senales": [
   {
-   "abierta": false,
-   "cierre": "objetivo 2",
-   "comprada": false,
-   "creada": 1796074913.0865004,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.712739758436896,
-   "entrada_max": 0.726658881216943,
-   "pool": "0xb249B6E4AC29301f680963a45FaC7D09779Ef980",
-   "red": "bsc",
-   "riesgo_pct": 7.811615735074426,
-   "simbolo": "RIVER",
-   "stop": 0.6570632673167079,
-   "t1": 0.7962544951171779,
-   "t2": 0.87976923179746,
-   "tipo": "retroceso",
-   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 0.8924,
-   "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
-  },
-  {
    "abierta": true,
    "comprada": false,
    "creada": 1796605845.1054654,
@@ -36,10 +16,10 @@
    "t2": 1.204873723317047,
    "tipo": "retroceso",
    "token": "0x1111b3ded9f1fe1801ad4ebef8e2788183a24111",
-   "ultimo_precio": 1.084,
+   "ultimo_precio": 1.086,
    "url": "https://dexscreener.com/monad/0xe153201e40f50ebc9da7be3aa9c419f185c97f44"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-07T09:56:13+00:00"
+ "ultima_vuelta": "2026-12-07T23:38:28+00:00"
 }
