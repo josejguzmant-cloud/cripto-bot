@@ -1,7 +1,8 @@
 {
  "senales": [
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "vencida",
    "comprada": false,
    "creada": 1796605845.1054654,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -21,5 +22,5 @@
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-08T20:55:16+00:00"
+ "ultima_vuelta": "2026-12-09T05:20:44+00:00"
 }
