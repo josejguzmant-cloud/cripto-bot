@@ -1,26 +1,5 @@
 {
- "senales": [
-  {
-   "abierta": false,
-   "cierre": "vencida",
-   "comprada": false,
-   "creada": 1796605845.1054654,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 1.082,
-   "entrada_max": 1.0922394769430874,
-   "pool": "0xe153201e40F50EBc9DA7Be3AA9C419f185C97F44",
-   "red": "monad",
-   "riesgo_pct": 3.785388888387151,
-   "simbolo": "EURW",
-   "stop": 1.041042092227651,
-   "t1": 1.1434368616585235,
-   "t2": 1.204873723317047,
-   "tipo": "retroceso",
-   "token": "0x1111b3ded9f1fe1801ad4ebef8e2788183a24111",
-   "ultimo_precio": 1.086,
-   "url": "https://dexscreener.com/monad/0xe153201e40f50ebc9da7be3aa9c419f185c97f44"
-  }
- ],
+ "senales": [],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-13T14:12:52+00:00"
+ "ultima_vuelta": "2026-12-14T05:09:18+00:00"
 }
