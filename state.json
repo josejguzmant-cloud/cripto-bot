@@ -1,5 +1,24 @@
 {
- "senales": [],
+ "senales": [
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797406989.8573163,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 23.95,
+   "entrada_max": 24.14576245778811,
+   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
+   "red": "base",
+   "riesgo_pct": 3.269519127985163,
+   "simbolo": "VVV",
+   "stop": 23.166950168847553,
+   "t1": 25.12457474672867,
+   "t2": 26.29914949345734,
+   "tipo": "retroceso",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
+  }
+ ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-15T16:14:12+00:00"
+ "ultima_vuelta": "2026-12-16T07:44:16+00:00"
 }
