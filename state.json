@@ -1,7 +1,8 @@
 {
  "senales": [
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797406989.8573163,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -17,10 +18,10 @@
    "t2": 26.29914949345734,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 25.5,
+   "ultimo_precio": 26.37,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-17T06:35:14+00:00"
+ "ultima_vuelta": "2026-12-17T13:45:07+00:00"
 }
