@@ -11,15 +11,16 @@
    "red": "base",
    "riesgo_pct": 3.269519127985163,
    "simbolo": "VVV",
-   "stop": 23.166950168847553,
+   "stop": 23.95,
    "t1": 25.12457474672867,
+   "t1_alcanzado": true,
    "t2": 26.29914949345734,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 25.03,
+   "ultimo_precio": 25.5,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-17T00:32:06+00:00"
+ "ultima_vuelta": "2026-12-17T06:35:14+00:00"
 }
