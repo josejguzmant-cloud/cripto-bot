@@ -37,6 +37,7 @@
    "t2": 29.794224199221997,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "ultimo_precio": 26.37,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -55,9 +56,10 @@
    "t2": 0.9466665784989593,
    "tipo": "retroceso",
    "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
+   "ultimo_precio": 0.8204,
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-18T01:45:36+00:00"
+ "ultima_vuelta": "2026-12-18T07:20:37+00:00"
 }
