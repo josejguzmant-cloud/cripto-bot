@@ -38,7 +38,7 @@
    "t2": 29.794224199221997,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.85,
+   "ultimo_precio": 28.33,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -78,7 +78,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.85,
+   "ultimo_precio": 28.33,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -98,7 +98,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.85,
+   "ultimo_precio": 28.33,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -118,7 +118,7 @@
    "t2": 1.2739760570571328,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.21,
+   "ultimo_precio": 1.22,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   },
   {
@@ -138,7 +138,7 @@
    "t2": 1.2739760570571328,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.21,
+   "ultimo_precio": 1.22,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   },
   {
@@ -157,6 +157,7 @@
    "t2": 32.2801250845042,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "ultimo_precio": 28.33,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -175,9 +176,10 @@
    "t2": 1.369204951107904,
    "tipo": "ruptura",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+   "ultimo_precio": 1.22,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-19T01:42:08+00:00"
+ "ultima_vuelta": "2026-12-19T07:02:28+00:00"
 }
