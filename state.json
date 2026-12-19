@@ -38,7 +38,7 @@
    "t2": 29.794224199221997,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.31,
+   "ultimo_precio": 28.85,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -78,7 +78,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.31,
+   "ultimo_precio": 28.85,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -98,7 +98,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.31,
+   "ultimo_precio": 28.85,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -112,12 +112,13 @@
    "red": "bsc",
    "riesgo_pct": 3.917428568922015,
    "simbolo": "RIVER",
-   "stop": 1.095341314314289,
+   "stop": 1.14,
    "t1": 1.2069880285285663,
+   "t1_alcanzado": true,
    "t2": 1.2739760570571328,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.18,
+   "ultimo_precio": 1.21,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   },
   {
@@ -131,15 +132,52 @@
    "red": "bsc",
    "riesgo_pct": 3.917428568922015,
    "simbolo": "RIVER",
-   "stop": 1.095341314314289,
+   "stop": 1.14,
    "t1": 1.2069880285285663,
+   "t1_alcanzado": true,
    "t2": 1.2739760570571328,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.18,
+   "ultimo_precio": 1.21,
+   "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797644462.2476037,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 28.85,
+   "entrada_max": 29.135843757042018,
+   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
+   "red": "base",
+   "riesgo_pct": 3.963171674759327,
+   "simbolo": "VVV",
+   "stop": 27.706624971831936,
+   "t1": 30.5650625422521,
+   "t2": 32.2801250845042,
+   "tipo": "retroceso",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797644462.2476037,
+   "detalle": "rompió el máximo de las últimas 6 horas con volumen fuerte",
+   "entrada": 1.21,
+   "entrada_max": 1.223267079258992,
+   "pool": "0xb249B6E4AC29301f680963a45FaC7D09779Ef980",
+   "red": "bsc",
+   "riesgo_pct": 4.385811325286615,
+   "simbolo": "RIVER",
+   "stop": 1.156931682964032,
+   "t1": 1.2896024755539521,
+   "t2": 1.369204951107904,
+   "tipo": "ruptura",
+   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-18T22:39:31+00:00"
+ "ultima_vuelta": "2026-12-19T01:42:08+00:00"
 }
