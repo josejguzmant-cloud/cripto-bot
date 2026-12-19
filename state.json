@@ -38,7 +38,7 @@
    "t2": 29.794224199221997,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 27.93,
+   "ultimo_precio": 28.23,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -78,7 +78,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 27.93,
+   "ultimo_precio": 28.23,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -98,7 +98,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 27.93,
+   "ultimo_precio": 28.23,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -159,7 +159,7 @@
    "t2": 32.2801250845042,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 27.93,
+   "ultimo_precio": 28.23,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -184,5 +184,5 @@
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-19T17:38:10+00:00"
+ "ultima_vuelta": "2026-12-19T20:31:19+00:00"
 }
