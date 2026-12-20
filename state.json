@@ -22,7 +22,8 @@
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "vencida",
    "comprada": false,
    "creada": 1797558243.5422783,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -38,7 +39,7 @@
    "t2": 29.794224199221997,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.6,
+   "ultimo_precio": 29.61,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -62,7 +63,8 @@
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797602787.902789,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -78,11 +80,12 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.6,
+   "ultimo_precio": 29.61,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797602787.902789,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -98,7 +101,7 @@
    "t2": 29.495327344016907,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.6,
+   "ultimo_precio": 29.61,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -159,7 +162,7 @@
    "t2": 32.2801250845042,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 28.6,
+   "ultimo_precio": 29.61,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -181,8 +184,26 @@
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "ultimo_precio": 1.14,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797732948.4611044,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.1138,
+   "entrada_max": 0.11486850810461646,
+   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "red": "solana",
+   "riesgo_pct": 3.755740262272269,
+   "simbolo": "USELESS",
+   "stop": 0.10952596758153416,
+   "t1": 0.12021104862769877,
+   "t2": 0.12662209725539753,
+   "tipo": "retroceso",
+   "token": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "url": "https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-19T23:29:50+00:00"
+ "ultima_vuelta": "2026-12-20T02:16:41+00:00"
 }
