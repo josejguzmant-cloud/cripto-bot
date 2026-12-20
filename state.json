@@ -157,12 +157,13 @@
    "red": "base",
    "riesgo_pct": 3.963171674759327,
    "simbolo": "VVV",
-   "stop": 27.706624971831936,
+   "stop": 28.85,
    "t1": 30.5650625422521,
+   "t1_alcanzado": true,
    "t2": 32.2801250845042,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 29.53,
+   "ultimo_precio": 31.56,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -186,7 +187,8 @@
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797732948.4611044,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -201,10 +203,10 @@
    "t2": 0.12662209725539753,
    "tipo": "retroceso",
    "token": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-   "ultimo_precio": 0.1171,
+   "ultimo_precio": 0.1294,
    "url": "https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-20T08:24:30+00:00"
+ "ultima_vuelta": "2026-12-20T14:45:23+00:00"
 }
