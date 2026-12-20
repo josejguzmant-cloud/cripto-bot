@@ -163,7 +163,7 @@
    "t2": 32.2801250845042,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 31.56,
+   "ultimo_precio": 31.19,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -205,8 +205,26 @@
    "token": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
    "ultimo_precio": 0.1294,
    "url": "https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797792873.2312553,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.01275,
+   "entrada_max": 0.01287488341500564,
+   "pool": "0xCF39e58ed4deCc9ef7Bdb2F9335602DC22BE99b4",
+   "red": "bsc",
+   "riesgo_pct": 3.9179110590004638,
+   "simbolo": "WoD",
+   "stop": 0.01225046633997744,
+   "t1": 0.013499300490033839,
+   "t2": 0.014248600980067676,
+   "tipo": "retroceso",
+   "token": "0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8",
+   "url": "https://dexscreener.com/bsc/0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-20T14:45:23+00:00"
+ "ultima_vuelta": "2026-12-20T18:56:33+00:00"
 }
