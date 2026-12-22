@@ -226,8 +226,26 @@
    "token": "0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8",
    "ultimo_precio": 0.01224,
    "url": "https://dexscreener.com/bsc/0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1797963587.4295034,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.1128,
+   "entrada_max": 0.11422434842772618,
+   "pool": "0xbC42145d5A574EDe9b8860FCa2A49EB7B239Efa5",
+   "red": "bsc",
+   "riesgo_pct": 5.050880949383604,
+   "simbolo": "SKYAI",
+   "stop": 0.10710260628909529,
+   "t1": 0.12134609056635706,
+   "t2": 0.1298921811327141,
+   "tipo": "retroceso",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "url": "https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-22T11:46:49+00:00"
+ "ultima_vuelta": "2026-12-22T18:20:54+00:00"
 }
