@@ -228,7 +228,8 @@
    "url": "https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "stop",
    "comprada": false,
    "creada": 1797996656.0822167,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -244,10 +245,28 @@
    "t2": 0.8243021591146771,
    "tipo": "retroceso",
    "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.79,
+   "ultimo_precio": 0.7373,
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798047877.7308123,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 1.25,
+   "entrada_max": 1.2707154166479075,
+   "pool": "0xb249B6E4AC29301f680963a45FaC7D09779Ef980",
+   "red": "bsc",
+   "riesgo_pct": 6.6289333273303965,
+   "simbolo": "RIVER",
+   "stop": 1.16713833340837,
+   "t1": 1.3742924998874448,
+   "t2": 1.49858499977489,
+   "tipo": "retroceso",
+   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+   "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-23T10:52:50+00:00"
+ "ultima_vuelta": "2026-12-23T17:45:57+00:00"
 }
