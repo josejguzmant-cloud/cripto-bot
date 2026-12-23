@@ -264,9 +264,28 @@
    "t2": 1.49858499977489,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+   "ultimo_precio": 1.21,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798064214.785766,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.6743,
+   "entrada_max": 0.6803372055900023,
+   "pool": "0x924E62a3689e7B94F397E61ac796DaBfEa32E93B",
+   "red": "bsc",
+   "riesgo_pct": 3.581317271245643,
+   "simbolo": "TRADOOR",
+   "stop": 0.6501511776399906,
+   "t1": 0.710523233540014,
+   "t2": 0.7467464670800281,
+   "tipo": "retroceso",
+   "token": "0x9123400446a56176eb1b6be9ee5cf703e409f492",
+   "url": "https://dexscreener.com/bsc/0x924e62a3689e7b94f397e61ac796dabfea32e93b"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-23T17:45:57+00:00"
+ "ultima_vuelta": "2026-12-23T22:18:01+00:00"
 }
