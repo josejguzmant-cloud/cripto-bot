@@ -264,7 +264,7 @@
    "t2": 1.49858499977489,
    "tipo": "retroceso",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.18,
+   "ultimo_precio": 1.24,
    "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
   },
   {
@@ -286,8 +286,26 @@
    "token": "0x9123400446a56176eb1b6be9ee5cf703e409f492",
    "ultimo_precio": 0.6398,
    "url": "https://dexscreener.com/bsc/0x924e62a3689e7b94f397e61ac796dabfea32e93b"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798130835.563222,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.0476,
+   "entrada_max": 0.048097110361523254,
+   "pool": "0xddb7c51482e99562A395b8c00AF11D82BBF03124",
+   "red": "bsc",
+   "riesgo_pct": 4.177397995993689,
+   "simbolo": "STRN",
+   "stop": 0.04561155855390701,
+   "t1": 0.050582662169139495,
+   "t2": 0.05356532433827899,
+   "tipo": "retroceso",
+   "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+   "url": "https://dexscreener.com/bsc/0xddb7c51482e99562a395b8c00af11d82bbf03124"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-24T09:31:09+00:00"
+ "ultima_vuelta": "2026-12-24T16:48:21+00:00"
 }
