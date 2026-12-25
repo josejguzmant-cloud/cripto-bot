@@ -2,47 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "vencida",
-   "comprada": false,
-   "creada": 1797558243.5422783,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 26.67,
-   "entrada_max": 26.930352016601834,
-   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
-   "red": "base",
-   "riesgo_pct": 3.904792150008743,
-   "simbolo": "VVV",
-   "stop": 26.67,
-   "t1": 28.232112099611,
-   "t1_alcanzado": true,
-   "t2": 29.794224199221997,
-   "tipo": "retroceso",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 29.61,
-   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
-  },
-  {
-   "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1797558243.5422783,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.8313,
-   "entrada_max": 0.84091388154158,
-   "pool": "0x0e6E1F47C64f517fc9dC35698718C7Dfc708D534",
-   "red": "bsc",
-   "riesgo_pct": 4.625950459078522,
-   "simbolo": "DGAI",
-   "stop": 0.7928444738336803,
-   "t1": 0.8889832892494797,
-   "t2": 0.9466665784989593,
-   "tipo": "retroceso",
-   "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.7834,
-   "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
-  },
-  {
-   "abierta": false,
    "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797602787.902789,
@@ -303,10 +262,10 @@
    "t2": 0.05356532433827899,
    "tipo": "retroceso",
    "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
-   "ultimo_precio": 0.04744,
+   "ultimo_precio": 0.04871,
    "url": "https://dexscreener.com/bsc/0xddb7c51482e99562a395b8c00af11d82bbf03124"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-24T21:40:59+00:00"
+ "ultima_vuelta": "2026-12-25T01:52:54+00:00"
 }
