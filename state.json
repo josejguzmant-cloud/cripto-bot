@@ -138,7 +138,7 @@
    "t2": 0.05356532433827899,
    "tipo": "retroceso",
    "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
-   "ultimo_precio": 0.04699,
+   "ultimo_precio": 0.04749,
    "url": "https://dexscreener.com/bsc/0xddb7c51482e99562a395b8c00af11d82bbf03124"
   },
   {
@@ -157,10 +157,64 @@
    "t2": 0.8093858013802465,
    "tipo": "retroceso",
    "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.7069,
+   "ultimo_precio": 0.7156,
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798295006.9177396,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 33.095,
+   "entrada_max": 33.36243121671093,
+   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
+   "red": "base",
+   "riesgo_pct": 3.2322854414374413,
+   "simbolo": "VVV",
+   "stop": 32.02527513315628,
+   "t1": 34.69958730026558,
+   "t2": 36.30417460053116,
+   "tipo": "retroceso",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798295006.9177396,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 33.095,
+   "entrada_max": 33.36243121671093,
+   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
+   "red": "base",
+   "riesgo_pct": 3.2322854414374413,
+   "simbolo": "VVV",
+   "stop": 32.02527513315628,
+   "t1": 34.69958730026558,
+   "t2": 36.30417460053116,
+   "tipo": "retroceso",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798295006.9177396,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 33.095,
+   "entrada_max": 33.36243121671093,
+   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
+   "red": "base",
+   "riesgo_pct": 3.2322854414374413,
+   "simbolo": "VVV",
+   "stop": 32.02527513315628,
+   "t1": 34.69958730026558,
+   "t2": 36.30417460053116,
+   "tipo": "retroceso",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-26T07:27:06+00:00"
+ "ultima_vuelta": "2026-12-26T14:24:46+00:00"
 }
