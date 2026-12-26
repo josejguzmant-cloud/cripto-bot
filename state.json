@@ -2,47 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "vencida",
-   "comprada": false,
-   "creada": 1797644462.2476037,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 28.85,
-   "entrada_max": 29.135843757042018,
-   "pool": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
-   "red": "base",
-   "riesgo_pct": 3.963171674759327,
-   "simbolo": "VVV",
-   "stop": 28.85,
-   "t1": 30.5650625422521,
-   "t1_alcanzado": true,
-   "t2": 32.2801250845042,
-   "tipo": "retroceso",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 30.85,
-   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
-  },
-  {
-   "abierta": false,
-   "cierre": "stop",
-   "comprada": false,
-   "creada": 1797644462.2476037,
-   "detalle": "rompió el máximo de las últimas 6 horas con volumen fuerte",
-   "entrada": 1.21,
-   "entrada_max": 1.223267079258992,
-   "pool": "0xb249B6E4AC29301f680963a45FaC7D09779Ef980",
-   "red": "bsc",
-   "riesgo_pct": 4.385811325286615,
-   "simbolo": "RIVER",
-   "stop": 1.156931682964032,
-   "t1": 1.2896024755539521,
-   "t2": 1.369204951107904,
-   "tipo": "ruptura",
-   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-   "ultimo_precio": 1.14,
-   "url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
-  },
-  {
-   "abierta": false,
    "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1797732948.4611044,
@@ -179,7 +138,7 @@
    "t2": 0.05356532433827899,
    "tipo": "retroceso",
    "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
-   "ultimo_precio": 0.04749,
+   "ultimo_precio": 0.04699,
    "url": "https://dexscreener.com/bsc/0xddb7c51482e99562a395b8c00af11d82bbf03124"
   },
   {
@@ -198,10 +157,10 @@
    "t2": 0.8093858013802465,
    "tipo": "retroceso",
    "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.7071,
+   "ultimo_precio": 0.7069,
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-26T01:19:48+00:00"
+ "ultima_vuelta": "2026-12-26T07:27:06+00:00"
 }
