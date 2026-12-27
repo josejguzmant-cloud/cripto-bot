@@ -2,26 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "objetivo 2",
-   "comprada": false,
-   "creada": 1797732948.4611044,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.1138,
-   "entrada_max": 0.11486850810461646,
-   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
-   "red": "solana",
-   "riesgo_pct": 3.755740262272269,
-   "simbolo": "USELESS",
-   "stop": 0.10952596758153416,
-   "t1": 0.12021104862769877,
-   "t2": 0.12662209725539753,
-   "tipo": "retroceso",
-   "token": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-   "ultimo_precio": 0.1294,
-   "url": "https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp"
-  },
-  {
-   "abierta": false,
    "cierre": "stop",
    "comprada": false,
    "creada": 1797792873.2312553,
@@ -159,7 +139,7 @@
    "t2": 0.8093858013802465,
    "tipo": "retroceso",
    "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.6908,
+   "ultimo_precio": 0.6958,
    "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
   },
   {
@@ -178,7 +158,7 @@
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.94,
+   "ultimo_precio": 33.17,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -197,7 +177,7 @@
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.94,
+   "ultimo_precio": 33.17,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -216,7 +196,7 @@
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.94,
+   "ultimo_precio": 33.17,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -235,7 +215,7 @@
    "t2": 0.12994145230324505,
    "tipo": "retroceso",
    "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-   "ultimo_precio": 0.1071,
+   "ultimo_precio": 0.116,
    "url": "https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
   },
   {
@@ -254,7 +234,7 @@
    "t2": 0.009859206365087294,
    "tipo": "retroceso",
    "token": "0x853a7c99227499dba9db8c3a02aa691afdebf841",
-   "ultimo_precio": 0.008454,
+   "ultimo_precio": 0.008556,
    "url": "https://dexscreener.com/base/0xf1cacd7e005b9337c58aae77bc88d93c635cdf4d"
   },
   {
@@ -273,7 +253,7 @@
    "t2": 36.55604014143009,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.94,
+   "ultimo_precio": 33.17,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -292,9 +272,10 @@
    "t2": 0.0014799792589556043,
    "tipo": "retroceso",
    "token": "0x8c0d3adcf8ce094e1ae437557ec90a6374dc9bdd",
+   "ultimo_precio": 0.001198,
    "url": "https://dexscreener.com/base/0xe2444faa67022125a059c19d5737d8e4dad251fa"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-27T01:59:26+00:00"
+ "ultima_vuelta": "2026-12-27T08:38:27+00:00"
 }
