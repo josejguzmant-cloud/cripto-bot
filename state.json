@@ -260,7 +260,8 @@
    "url": "https://dexscreener.com/base/0xe2444faa67022125a059c19d5737d8e4dad251fa"
   },
   {
-   "abierta": true,
+   "abierta": false,
+   "cierre": "stop",
    "comprada": false,
    "creada": 1798401679.718461,
    "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
@@ -275,7 +276,7 @@
    "t2": 0.034284163186606764,
    "tipo": "retroceso",
    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-   "ultimo_precio": 0.02955,
+   "ultimo_precio": 0.02651,
    "url": "https://dexscreener.com/bsc/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
   },
   {
@@ -294,9 +295,28 @@
    "t2": 0.013993850943652306,
    "tipo": "ruptura",
    "token": "0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8",
+   "ultimo_precio": 0.012,
    "url": "https://dexscreener.com/bsc/0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
+  },
+  {
+   "abierta": true,
+   "comprada": false,
+   "creada": 1798459766.1048381,
+   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
+   "entrada": 0.2639,
+   "entrada_max": 0.26682134865359874,
+   "pool": "0xAE02717e94C9B5bAe817601a49B4584F58324015",
+   "red": "bsc",
+   "riesgo_pct": 4.427963097535028,
+   "simbolo": "LIGHT",
+   "stop": 0.2522146053856051,
+   "t1": 0.28142809192159246,
+   "t2": 0.29895618384318484,
+   "tipo": "retroceso",
+   "token": "0x477c2c0459004e3354ba427fa285d7c053203c0e",
+   "url": "https://dexscreener.com/bsc/0xae02717e94c9b5bae817601a49b4584f58324015"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-28T03:26:48+00:00"
+ "ultima_vuelta": "2026-12-28T12:10:19+00:00"
 }
