@@ -134,12 +134,13 @@
    "red": "base",
    "riesgo_pct": 3.2322854414374413,
    "simbolo": "VVV",
-   "stop": 32.02527513315628,
+   "stop": 33.095,
    "t1": 34.69958730026558,
+   "t1_alcanzado": true,
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.52,
+   "ultimo_precio": 36.19,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -153,12 +154,13 @@
    "red": "base",
    "riesgo_pct": 3.2322854414374413,
    "simbolo": "VVV",
-   "stop": 32.02527513315628,
+   "stop": 33.095,
    "t1": 34.69958730026558,
+   "t1_alcanzado": true,
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.52,
+   "ultimo_precio": 36.19,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -172,12 +174,13 @@
    "red": "base",
    "riesgo_pct": 3.2322854414374413,
    "simbolo": "VVV",
-   "stop": 32.02527513315628,
+   "stop": 33.095,
    "t1": 34.69958730026558,
+   "t1_alcanzado": true,
    "t2": 36.30417460053116,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.52,
+   "ultimo_precio": 36.19,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -231,12 +234,13 @@
    "red": "base",
    "riesgo_pct": 3.270291520406618,
    "simbolo": "VVV",
-   "stop": 32.201319952856636,
+   "stop": 33.29,
    "t1": 34.92302007071504,
+   "t1_alcanzado": true,
    "t2": 36.55604014143009,
    "tipo": "retroceso",
    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "ultimo_precio": 32.52,
+   "ultimo_precio": 36.19,
    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
   },
   {
@@ -295,7 +299,7 @@
    "t2": 0.013993850943652306,
    "tipo": "ruptura",
    "token": "0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8",
-   "ultimo_precio": 0.012,
+   "ultimo_precio": 0.01161,
    "url": "https://dexscreener.com/bsc/0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
   },
   {
@@ -314,9 +318,10 @@
    "t2": 0.29895618384318484,
    "tipo": "retroceso",
    "token": "0x477c2c0459004e3354ba427fa285d7c053203c0e",
+   "ultimo_precio": 0.2623,
    "url": "https://dexscreener.com/bsc/0xae02717e94c9b5bae817601a49b4584f58324015"
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-28T12:10:19+00:00"
+ "ultima_vuelta": "2026-12-28T22:27:10+00:00"
 }
