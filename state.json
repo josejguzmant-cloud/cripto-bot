@@ -2,27 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "objetivo 2",
-   "comprada": false,
-   "creada": 1798130835.563222,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.0476,
-   "entrada_max": 0.048097110361523254,
-   "pool": "0xddb7c51482e99562A395b8c00AF11D82BBF03124",
-   "red": "bsc",
-   "riesgo_pct": 4.177397995993689,
-   "simbolo": "STRN",
-   "stop": 0.0476,
-   "t1": 0.050582662169139495,
-   "t1_alcanzado": true,
-   "t2": 0.05356532433827899,
-   "tipo": "retroceso",
-   "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
-   "ultimo_precio": 0.05424,
-   "url": "https://dexscreener.com/bsc/0xddb7c51482e99562a395b8c00af11d82bbf03124"
-  },
-  {
-   "abierta": false,
    "cierre": "vencida",
    "comprada": false,
    "creada": 1798214305.2173223,
@@ -367,5 +346,5 @@
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2026-12-31T10:30:19+00:00"
+ "ultima_vuelta": "2026-12-31T18:03:58+00:00"
 }
