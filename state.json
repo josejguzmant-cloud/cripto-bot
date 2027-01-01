@@ -2,26 +2,6 @@
  "senales": [
   {
    "abierta": false,
-   "cierre": "vencida",
-   "comprada": false,
-   "creada": 1798214305.2173223,
-   "detalle": "bajó a la media de 21 velas y está rebotando hacia arriba",
-   "entrada": 0.7135,
-   "entrada_max": 0.7214904834483539,
-   "pool": "0x0e6E1F47C64f517fc9dC35698718C7Dfc708D534",
-   "red": "bsc",
-   "riesgo_pct": 4.479598289196286,
-   "simbolo": "DGAI",
-   "stop": 0.6815380662065845,
-   "t1": 0.7614429006901233,
-   "t2": 0.8093858013802465,
-   "tipo": "retroceso",
-   "token": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-   "ultimo_precio": 0.7193,
-   "url": "https://dexscreener.com/bsc/0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
-  },
-  {
-   "abierta": false,
    "cierre": "objetivo 2",
    "comprada": false,
    "creada": 1798295006.9177396,
@@ -346,5 +326,5 @@
   }
  ],
  "telegram_offset": 779432191,
- "ultima_vuelta": "2027-01-01T12:28:02+00:00"
+ "ultima_vuelta": "2027-01-01T20:20:30+00:00"
 }
